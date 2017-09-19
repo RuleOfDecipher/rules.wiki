@@ -12,6 +12,7 @@
 
 5. Subject may make demands that can be met without incurring physical, mental, emotional, spiritual, or other harm at the time the demands are made.
 6. If the other subjects cannot fulfill the demands, the reason should be elaborated and both parties shall agree to stop the demand.
+7. Holding of the hands, cuddling, and making outs are acceptable when the second subject is experiencing the course of monthly cycle.
 
 **AVAILABILITY**
 
@@ -22,8 +23,8 @@
 11. The first subject can terminate the communications by stating "LACORTE".
 12. The first subject can specify the end of communications.
 13. If the time is not specified, then the communications should be terminated immediately.
-14. Hangouts will be held once a week at the specified place.
-15. Dinners will be held on Wednesday or Thursday. Whenever the two parties are available.
+14. Hangouts will be held thrice a week at the specified location.
+15. Dinners will be held on Wednesday or Thursday. Whenever the two parties are both available.
 
 The two parties should equally benefit in terms of actions, favors, and etc.
 
