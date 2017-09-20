@@ -19,22 +19,23 @@
 9. Holding of the hands, cuddling, and MOMOL are the only acceptable actions when the second subject is experiencing the course of monthly cycle.
 10. Fellatio can only be granted by the second subject if Cunnilingus was first given by the first subject.
 11. No acts involving fire play. No acts involving urination or defecation and the products thereof. No acts involving needles, knives, cutting, piercing, or blood. No acts involving gynecological medical instruments. No acts involving children or animals. No acts that will leave any permanent marks on the skin. No acts involving breath control. No activity that involves the direct contact of electric current (whether alternating or direct), fire or flames to the body.
+12. The second subject cannot communicate to the main subject in any means. Inluding but not limited to text, social media, or call. Using different contact number is also not allowed.
 
 
 **AVAILABILITY**
 
-12. Subjects will only be available during work days. Further allocated time can be mutually agreed.
-13. Subjects reserve the right to dismiss the availability at any time and for any reason. The subject may request her release at any time, such request to be granted at the discretion of the other subject.
-14. No communications should be committed outside the availability period.
-15. The first subject could communicate with the second subject any time of the day or outside the allocated time. This rule is not applicable to the second subject.
-16. The first subject can terminate the communications by stating "LACORTE".
-17. The first subject can specify the end of communications.
-18. If the time is not specified, then the communications should be terminated immediately.
-19. Hangouts will be held twice a week at the specified location.
-20. Dinners will be held on Wednesday or Thursday. Whenever the two parties are both available.
+13. Subjects will only be available during work days. Further allocated time can be mutually agreed.
+14. Subjects reserve the right to dismiss the availability at any time and for any reason. The subject may request her release at any time, such request to be granted at the discretion of the other subject.
+15. No communications should be committed outside the availability period.
+16. The first subject could communicate with the second subject any time of the day or outside the allocated time. This rule is not applicable to the second subject.
+17. The first subject can terminate the communications by stating "LACORTE".
+18. The first subject can specify the end of communications.
+19. If the time is not specified, then the communications should be terminated immediately.
+20. Hangouts will be held twice a week at the specified location.
+21. Dinners will be held on Wednesday or Thursday. Whenever the two parties are both available.
 
 
 **CONCLUSION**
 
-21. We the undersigned have read and understood fully the provisions of this contract. We freely accept the terms of this contract and have acknowledged this by our signatures below.
+22. We the undersigned have read and understood fully the provisions of this contract. We freely accept the terms of this contract and have acknowledged this by our signatures below.
 
