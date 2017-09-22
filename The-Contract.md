@@ -28,8 +28,8 @@
 15. Subjects reserve the right to dismiss the availability at any time and for any reason. The subject may request her release at any time, such request to be granted at the discretion of the other subject.
 16. No communications should be committed outside the availability period.
 17. The first subject could communicate with the second subject any time of the day or outside the allocated time. This rule is not applicable to the second subject.
-18. The first subject can terminate the communications by stating "LACORTE".
-19. The first subject can specify the end of communications.
+18. Both subjects can terminate the communications by stating "LACORTE".
+19. Both subjects can specify the end of communications.
 20. If the time is not specified, then the communications should be terminated immediately.
 21. Hangouts will be held twice a week at the specified location.
 22. Dinners will be held on Wednesday or Thursday. Whenever the two parties are both available. During this time, the second subject should always be available for the first subject.
