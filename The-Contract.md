@@ -17,7 +17,7 @@
 7. Subject may demand a favor that can be met without incurring physical, mental, emotional, spiritual, or other harm at the time the demands are made.
 8. If the other subjects cannot fulfill the favor, the reason should be elaborated and both parties shall agree.
 9. Holding of the hands, cuddling, fellatio and kissing are the only acceptable actions when the second subject is experiencing the course of monthly cycle.
-10. The second subject should inform the first subject regarding fertility.
+10. The second subject should provide the first subject information regarding menstrual, fertility and ovulation cycle at the beginning of the month.
 11. No acts involving fire play. No acts involving urination or defecation and the products thereof. No acts involving needles, knives, cutting, piercing, or blood. No acts involving gynecological medical instruments. No acts involving children or animals. No acts that will leave any permanent marks on the skin. No acts involving breath control. No activity that involves the direct contact of electric current (whether alternating or direct), fire or flames to the body.
 12. The second subject cannot communicate with the main subject in any means. Inluding but not limited to text, social media, or call. Using different contact number is also not allowed.
 13. The first subject should not interfere to any affairs of the second subject.
