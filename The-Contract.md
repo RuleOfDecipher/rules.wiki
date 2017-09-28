@@ -16,8 +16,8 @@
 
 7. Subject may demand a favor that can be met without incurring physical, mental, emotional, spiritual, or other harm at the time the demands are made.
 8. If the other subjects cannot fulfill the favor, the reason should be elaborated and both parties shall agree.
-9. Holding of the hands, cuddling, and MOMOL are the only acceptable actions when the second subject is experiencing the course of monthly cycle.
-10. The second subject will grant the fellatio to the first subject if Cunnilingus was first given first.
+9. Holding of the hands, cuddling, fellatio and kissing are the only acceptable actions when the second subject is experiencing the course of monthly cycle.
+10. The second subject should inform the first subject regarding fertility.
 11. No acts involving fire play. No acts involving urination or defecation and the products thereof. No acts involving needles, knives, cutting, piercing, or blood. No acts involving gynecological medical instruments. No acts involving children or animals. No acts that will leave any permanent marks on the skin. No acts involving breath control. No activity that involves the direct contact of electric current (whether alternating or direct), fire or flames to the body.
 12. The second subject cannot communicate with the main subject in any means. Inluding but not limited to text, social media, or call. Using different contact number is also not allowed.
 13. The first subject should not interfere to any affairs of the second subject.
@@ -28,7 +28,7 @@
 15. Subjects reserve the right to dismiss the availability at any time and for any reason. The subject may request her release at any time, such request to be granted at the discretion of the other subject.
 16. No communications should be committed outside the availability period.
 17. The first subject could communicate with the second subject any time of the day or outside the allocated time. This rule is not applicable to the second subject.
-18. Both subjects can terminate the communications by stating "LACORTE".
+18. Both subjects can terminate the communications by stating "LACORTE". Reason should be specified.
 19. Both subjects can specify the end of communications.
 20. If the time is not specified, then the communications should be terminated immediately.
 21. Hangouts will be held twice a week at the specified location.
